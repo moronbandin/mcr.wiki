@@ -1,2 +1,2 @@
-- Judaismo
+- [Judaismo](https://github.com/moronbandin/mcr/judaismo)
 - Islam
